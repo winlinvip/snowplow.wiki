@@ -1,4 +1,4 @@
-[[Home]] *|* [[About|Snowplow-overview]] *|*
-[[Project|Snowplow-project-and-community]] *|*
-[[Setup Guide|Setting-up-Snowplow]] *|*
-[[Technical Docs|Snowplow-technical-documentation]] *|* Copyright &copy; 2012-2014 Snowplow Analytics Ltd
+[[Home]] *|* [[About|v1_CN_Product]] *|*
+[[Project| v1_CN_Project]] *|*
+[[Setup Guide| v1_CN_Setup]] *|*
+[[Technical Docs| v1_CN_Docs]] *|* Copyright &copy; 2013-2015 winlin
